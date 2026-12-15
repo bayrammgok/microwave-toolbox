@@ -1,0 +1,23 @@
+{
+  "id": "S1A_IW_GRDH_1SDV_20240804T184242_20240804T184307_055067_06B588_rtc",
+  "href": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2024/8/4/IW/DV/S1A_IW_GRDH_1SDV_20240804T184242_20240804T184307_055067_06B588_8F49/measurement/iw-vv.rtc.tiff",
+  "datetime": "2024-08-04T18:42:55.233821Z",
+  "transform": [
+    10.0,
+    0.0,
+    421850.0,
+    0.0,
+    -10.0,
+    7125560.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "window": [
+    15534,
+    4709,
+    1536,
+    1536
+  ],
+  "sha256": "2a095c89975e1891b26e7a76c7b44da1be643e2eeccc4de0f8fb5039cbc24290"
+}
